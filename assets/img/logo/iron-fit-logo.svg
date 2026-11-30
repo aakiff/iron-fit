@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="173" height="47" viewBox="0 0 173 47">
+  <rect width="47" height="45" fill="#B6FF00"/>
+  <g fill="#101211">
+    <path d="M8 20h5v-4h3v4h15v-4h3v4h5v5h-5v4h-3v-4H16v4h-3v-4H8z"/>
+    <path d="M22 8h3v7h-3zm-4 3h3v4h-3zm8 0h3v4h-3z"/>
+  </g>
+  <text x="55" y="33" fill="#fff" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="900" letter-spacing="-1">IRON FIT</text>
+</svg>
